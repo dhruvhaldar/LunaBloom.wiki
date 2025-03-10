@@ -1,5 +1,3 @@
-# 🌟 LunaBloom: Menstrual Health Tracking App Roadmap 🌈
-
 ## 🚀 Current Features (Completed):
 
 ### 📅 Period Tracking
