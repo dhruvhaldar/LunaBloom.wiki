@@ -24,3 +24,6 @@
 * Average period duration
 * Periods tracked
 * Next period and ovulation predictions
+
+### MenstruAI 🩸
+* AI-powered chat assistant
