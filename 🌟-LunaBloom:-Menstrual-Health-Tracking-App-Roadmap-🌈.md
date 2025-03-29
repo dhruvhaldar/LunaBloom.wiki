@@ -1,4 +1,4 @@
-## 🚀 Current Features (Completed):
+## 🚀 Current Features (Completed)
 
 ### 📅 Period Tracking
 
